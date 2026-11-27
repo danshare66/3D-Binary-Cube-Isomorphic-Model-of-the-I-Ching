@@ -503,26 +503,25 @@ const hexName2 = GUA_BY_N[n2] + '\n' + bin1 + bin2;
         // 控制按钮
         let cubesVisible = true;
         let pathVisible = true;
+        let xiantianPathVisible = true;
+        let baguaVisible = true;
         let luoshuVisible = false; // 初始隐藏
-        
-        document.getElementById('toggleBagua').addEventListener('click', function() {
-            baguaVisible = !baguaVisible;
-            guaLinesGroup.visible = baguaVisible;
-            guaNamesGroup.visible = baguaVisible;
-            binaryLabelsGroup.visible = baguaVisible && !luoshuVisible;
-            this.textContent = baguaVisible ? '隐藏先天八卦' : '显示先天八卦';
-            this.style.background = baguaVisible ? 'rgba(0, 255, 0, 0.8)' : 'rgba(255, 100, 100, 0.8)';
+
+        document.getElementById('toggleCubes').addEventListener('click', function() {
+            cubesVisible = !cubesVisible;
+            nestedCubesGroup.visible = cubesVisible;
+            this.textContent = cubesVisible ? '隐藏嵌套立方体' : '显示嵌套立方体';
+            this.style.background = cubesVisible ? 'rgba(0, 255, 0, 0.8)' : 'rgba(255, 100, 100, 0.8)';
         });
 
-        document.getElementById('toggleLuoshu').addEventListener('click', function() {
-            luoshuVisible = !luoshuVisible;
-            luoshuGroup.visible = luoshuVisible;
-            binaryLabelsGroup.visible = baguaVisible && !luoshuVisible;
-            this.textContent = luoshuVisible ? '隐藏洛书数' : '显示洛书数';
-            this.style.background = luoshuVisible ? 'rgba(0, 255, 0, 0.8)' : 'rgba(255, 100, 100, 0.8)';
+        document.getElementById('togglePath').addEventListener('click', function() {
+            pathVisible = !pathVisible;
+            energyPath.visible = pathVisible;
+            energyBalls.forEach(b => b.mesh.visible = pathVisible);
+            this.textContent = pathVisible ? '隐藏洛书路径' : '显示洛书路径';
+            this.style.background = pathVisible ? 'rgba(0, 255, 0, 0.8)' : 'rgba(255, 100, 100, 0.8)';
         });
-        
-        let xiantianPathVisible = true;
+
         document.getElementById('toggleXiantianPath').addEventListener('click', function() {
             xiantianPathVisible = !xiantianPathVisible;
             xiantianPath.visible = xiantianPathVisible;
@@ -530,13 +529,11 @@ const hexName2 = GUA_BY_N[n2] + '\n' + bin1 + bin2;
             this.style.background = xiantianPathVisible ? 'rgba(0, 255, 0, 0.8)' : 'rgba(255, 100, 100, 0.8)';
         });
 
-        let baguaVisible = true;
-
         document.getElementById('toggleBagua').addEventListener('click', function() {
             baguaVisible = !baguaVisible;
             guaLinesGroup.visible = baguaVisible;
             guaNamesGroup.visible = baguaVisible;
-            binaryLabelsGroup.visible = baguaVisible;
+            binaryLabelsGroup.visible = baguaVisible && !luoshuVisible;
             this.textContent = baguaVisible ? '隐藏先天八卦' : '显示先天八卦';
             this.style.background = baguaVisible ? 'rgba(0, 255, 0, 0.8)' : 'rgba(255, 100, 100, 0.8)';
         });
@@ -544,11 +541,11 @@ const hexName2 = GUA_BY_N[n2] + '\n' + bin1 + bin2;
         document.getElementById('toggleLuoshu').addEventListener('click', function() {
             luoshuVisible = !luoshuVisible;
             luoshuGroup.visible = luoshuVisible;
-            binaryLabelsGroup.visible = !luoshuVisible; // 互斥显示
+            binaryLabelsGroup.visible = baguaVisible && !luoshuVisible;
             this.textContent = luoshuVisible ? '隐藏洛书数' : '显示洛书数';
             this.style.background = luoshuVisible ? 'rgba(0, 255, 0, 0.8)' : 'rgba(255, 100, 100, 0.8)';
         });
-
+        
         // 视角预设功能
         function setCameraPosition(x, y, z) {
             camera.position.set(x, y, z);
@@ -661,6 +658,6 @@ const hexName2 = GUA_BY_N[n2] + '\n' + bin1 + bin2;
         });
 
         animate();
-    </script>
-<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9d99b98d4fd71e38',t:'MTc3MzA1NTU4Ny4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</script>
+</body>
 </html>
