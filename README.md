@@ -87,6 +87,8 @@ $$X \leftrightarrow b_2,\qquad Z \leftrightarrow b_1,\qquad Y \leftrightarrow b_
 * docs/260318_首轮对话总结.md & docs/260503_深度对话整理.md — 早期对话缘起与历史档案（注：早期坐标草稿已由根目录校准版更正）
 * docs/高岛易断 · 略筮直取版.html — 以 main/app.js为核心包含高岛易断完整数据库的占卜应用程序
 * docs/其余为个人哲学随笔、教法辨析与文明反思手稿
+* README_v2.0.md — 前一版文件对比参考
+* K8_COSMIC_GEOMETRY_GUIDANCE_v1.0.md — 前一版文件对比参考
 
 ---
 
