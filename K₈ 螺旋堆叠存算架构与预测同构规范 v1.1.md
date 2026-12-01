@@ -4,7 +4,7 @@
 - **版本状态**：v1.1（本地真机实测校准与架构定稿版）
 - **协同构建**：danshare / 独立形式逻辑推演与实证校验
 - **理论基准**：`K8_COSMIC_GEOMETRY_GUIDANCE_v2.0.md`（T1–T12）与《老子与佛陀的双向系统 v3.0》
-- **取代与清洗**：取代 v1.0 早期假说
+- **取代替换**：取代替换 v1.0 早期假说
 - **实证状态**：已由本地 Python 环境（`real_audit_pure.py` / `test_k8_learnable.py` / `test_k8_spine_ablation.py` / `test_k8_v1_1_dual_spine.py`）完成全部无第三方库真实基准测试
 
 ---
