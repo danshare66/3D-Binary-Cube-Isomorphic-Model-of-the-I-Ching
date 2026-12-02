@@ -78,7 +78,6 @@ $$X \leftrightarrow b_2,\qquad Z \leftrightarrow b_1,\qquad Y \leftrightarrow b_
 * `K8_COSMIC_GEOMETRY_GUIDANCE_v2.0.md` — 方法论总宪章与已验证公理总账（v2.0）
 * `bagua_alignment.md` — 几何坐标、二进制与双投影一页基准表
 * `GEOMETRIC_CONSTITUTION_K8.md` — 面向 AI 架构同构的动力学理论规范（v3.0）
-* K₈ 螺旋堆叠存算架构与预测同构规范 v1.1.md
 * `CHANGELOG.md` — 真实版本演进日志
 
 ### B. 思想缘起、哲学路径与人文思辨
