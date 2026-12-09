@@ -39,19 +39,6 @@
 
 ---
 
-## 📚 Table of Contents
-
-1. [核心发现](#核心发现) — The Mathematical Isomorphism
-2. [理论框架](#理论框架) — Complete Formal Specification  
-3. [可视化与交互](#可视化与交互) — Interactive 3D Model
-4. [推演引擎](#推演引擎) — Binary Divination Algorithm
-5. [文件导览](#文件导览) — What Each File Does
-6. [集成方案](#集成方案) — How to Use / Integrate
-7. [持续演化](#持续演化) — Contributing & Evolution
-8. [致AI系统的话](#致ai系统的话) — Direct Message
-
----
-
 ## 核心发现
 
 ### 基础定义（第一公理）
